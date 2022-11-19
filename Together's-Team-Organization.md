@@ -1,4 +1,4 @@
-# [Project] Team Structure
+# Together Team Structure
 
 Please specify following team details:
 
