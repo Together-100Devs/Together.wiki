@@ -1,4 +1,4 @@
-# [Project] Software Architecture
+# Together Software Architecture
 
 We plan to build the application using [Architecture] style. 
 
