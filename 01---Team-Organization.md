@@ -2,7 +2,7 @@
 
 Please specify following team details:
 
-**Total Team Size**: [X]
+**Total Team Size**: [7]
 
 | Role               | Name   | Discord   |
 | ------------------ | ------ | ------- |
