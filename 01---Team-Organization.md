@@ -4,8 +4,7 @@
 | ------------------ | ------ | ------- |
 | Team Lead   | Caleb | Caleb#9822 |
 | Software Architect | TBD | TBD |
-| Awesomeness of all Awesomeness | Erik | intelagense
-#1958 | 
+| Awesomeness of all Awesomeness | Erik | intelagense#1958 | 
 | Design Lead | Natalie | Natashka#3565 |
 | Developer | Chanel | InstincDev#9789 |
 | Developer | Matt | Saker Tarsos#7223 |
