@@ -2,7 +2,15 @@
 
 Welcome to Together! We're excited to have you and hope you'll find these resources helpful.
 
-Onboarding resources:
+### Onboarding resources:
+
+### Engineer Team Introduction
+
+### Tools
+
+### Development Machine Setup
+
+### Accounts
 
 | Doc | Overview |
 |--|--|
