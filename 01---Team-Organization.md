@@ -31,7 +31,7 @@
 ### Developer
 
 - [ ] Engineers and stabilizes the product
-- [ ] Solves any technical problems emerging during development lifecycle
+- [ ] Solves any technical problems emerging during the development lifecycle
 
 ### Scrum Master
 
