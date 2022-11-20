@@ -1,9 +1,5 @@
 # Together Team Structure
 
-Please specify following team details:
-
-**Total Team Size**: [7]
-
 | Role               | Name   | Discord   |
 | ------------------ | ------ | ------- |
 | Team Lead   | Caleb | Caleb#9822 |
