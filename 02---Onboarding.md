@@ -1,6 +1,6 @@
 # New Developer Onboarding
 
-Welcome to Together! We're excited to have you and hope you'll find these resources helpful.
+Welcome to Together! We're excited to have you and hope you'll find these resources helpful. If at any point there is some confusion feel free to reach out to Eric or Caleb on Discord or join the 100Devs thread [here](https://discord.com/channels/735923219315425401/1038482732633825442)
 
 ### Onboarding resources:
 
