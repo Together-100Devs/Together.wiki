@@ -23,6 +23,8 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 **.env template setup**
 
 *Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
+
+```
 - PORT = 2121 (Do not change)
 - DB_STRING = YOUR_DATABASE_URI
 - CLOUD_NAME = YOUR_CLOUDINARY_CLOUD_NAME
@@ -30,6 +32,7 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 - API_SECRET = YOUR_CLOUDINARY_API_SECRET
 - DISCORD_CLIENT_ID = 1039303417199345684
 - DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
+```
 
 *Contact Eric or Caleb for `DISCORD_CLIENT_SECRET`*
 
