@@ -38,9 +38,7 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 
 **To start the Test Event API Execute these commands**
 
-- TBD
-- TBD
-- TBD
+- Execute `npm run dev-concurrent-mockServer 
 
 ### Accounts
 - [MongoDB Account](https://www.mongodb.com/)
