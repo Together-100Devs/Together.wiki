@@ -6,6 +6,10 @@ Welcome to Together! We're excited to have you and hope you'll find these resour
 
 ### Engineer Team Introduction
 
+Together is designed not only to create a product that provides value, but to be a opportunity for learning and group experience. Together is open to all varying skill sets, and encourages peer programming. Get started by following the instructions below and finding an issue that interests you! 
+
+Once you've completed all the tasks below, please join us in Discord. We collaborate out of the 100Devs discord and have a group thread [here](https://discord.com/channels/735923219315425401/1038482732633825442)
+
 ### Tools
 - [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -28,6 +32,12 @@ Welcome to Together! We're excited to have you and hope you'll find these resour
 - DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
 
 *Contact Eric or Caleb for `DISCORD_CLIENT_SECRET`*
+
+**To start the Test Event API Execute these commands**
+
+- TBD
+- TBD
+- TBD
 
 ### Accounts
 - [MongoDB Account](https://www.mongodb.com/)
