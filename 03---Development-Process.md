@@ -1,6 +1,6 @@
 # Development Process
 
-The application is developed using modified Feature model. Developers cannot commit to **master** branch.  All features are developed in feature branches. A feature can then be merged into master using Pull/merge request.
+The application is developed using a modified Feature model. Developers cannot commit to **main** branch.  All features are developed in feature branches. A feature can then be merged into development using Pull/merge request. The development branch is then merged into main once the feature is complete. 
 
 All branches must be named using the following conventions :
  - `feature/issue-{number}` : use for application new features 
@@ -16,13 +16,13 @@ All branches must be named using the following conventions :
   - Develop the specified requirements
   - commit and Push the code
   - Raise a Pull request when the code meets **[Checklist]((#pr-checklist))**
-  - Ask one of the pears for the review
+  - Ask one of the peers for the review
   - Address the required review comments
-  - After the review squash-merge the PR
+  - Merge will then be approved by a team member
 
 ###  PR Checklist :
-- code done as per the requirements. It should meet the acceptance criteria.
-- unit tests done for all business components
-- Integration test done the specified REST APIs
-- Build is passing  
-
+- [ ] I have executed `npm run lint` and resolved any outstanding errors. Most issues can be solved by executing `npm run format`
+- [ ] My code follows the style guidelines of this project
+- [ ] I have performed a self-review of my own code
+- [ ] I have commented my code, particularly in hard-to-understand areas
+- [ ] My changes generate no new warnings
