@@ -24,8 +24,10 @@ Welcome to Together! We're excited to have you and hope you'll find these resour
 - CLOUD_NAME = YOUR_CLOUDINARY_CLOUD_NAME
 - API_KEY = YOUR_CLOUDINARY_API_KEY
 - API_SECRET = YOUR_CLOUDINARY_API_SECRET
-- DISCORD_CLIENT_ID = DISCORD_CLIENT_ID
+- DISCORD_CLIENT_ID = 1039303417199345684
 - DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
+
+*Contact Eric or Caleb for `DISCORD_CLIENT_SECRET`*
 
 ### Accounts
 - [MongoDB Account](https://www.mongodb.com/)
