@@ -12,7 +12,7 @@ All branches must be named using the following conventions :
 
  Developers should follow the following steps :
   - Updated the `master` : `git pull origin master`
-  - create feature branch : `git chekout -b feature/issue-15469`
+  - create feature branch : `git checkout -b feature/issue-15469`
   - Develop the specified requirements
   - commit and Push the code
   - Raise a Pull request when the code meets **[Checklist]((#pr-checklist))**
