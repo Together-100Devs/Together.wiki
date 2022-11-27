@@ -15,11 +15,11 @@ The list of technologies we will use to build the application are as follows:
 
 | Technology          | Purpose                | Version  |
 | ------------------- | ---------------------- | -------- |
-| [JavaScript]        | [Programming Language] | [] |
 | [MongoDB]           | [Database]             | [3.6.5]   |
 | [Express]           | [Node.js Framework]    | [4.17.1]  |
-| [Node.js]           | [Backend Framework]    | [16.15.0]  |
 | [React]             | [Frontend]             | [18.2.0] |
+| [Node.js]           | [Backend Framework]    | [16.15.0]  |
+
 
 ## Non-functional Requirements
 
