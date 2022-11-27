@@ -7,10 +7,27 @@ Welcome to Together! We're excited to have you and hope you'll find these resour
 ### Engineer Team Introduction
 
 ### Tools
+- [Visual Studio Code](https://code.visualstudio.com/)
 
 ### Development Machine Setup
+- [Fork and clone repository](https://github.com/Caleb-Cohen/Together/blob/main/docs/CONTRIBUTING.md) to your local computer
+- Complete and store `.env` file in the `server/config` folder
+- `npm install` in the root folder. installs the required dependencies.
+- `npm run build` compiles the build folder. Lint must have no errors for build file command to complete. 
+- `npm run dev-concurrent` in the root folder.
+
+**.env template setup**
+- PORT = 2121 (Do not change)
+- DB_STRING = YOUR_DATABASE_URI
+- CLOUD_NAME = YOUR_CLOUDINARY_CLOUD_NAME
+- API_KEY = YOUR_CLOUDINARY_API_KEY
+- API_SECRET = YOUR_CLOUDINARY_API_SECRET
+- DISCORD_CLIENT_ID = DISCORD_CLIENT_ID
+- DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
 
 ### Accounts
+- [MongoDB Account](https://www.mongodb.com/)
+- [Discord Account](https://discord.com/)
 
 | Doc | Overview |
 |--|--|
