@@ -18,7 +18,7 @@ Welcome to Together! We're excited to have you and hope you'll find these resour
 
 **.env template setup**
 
-*Please copy and paste this template into a new .env file instead of removing .example from the file name*
+*Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
 - PORT = 2121 (Do not change)
 - DB_STRING = YOUR_DATABASE_URI
 - CLOUD_NAME = YOUR_CLOUDINARY_CLOUD_NAME
