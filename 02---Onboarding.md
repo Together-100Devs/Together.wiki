@@ -1,6 +1,6 @@
 # New Developer Onboarding
 
-Welcome to Together! We're excited to have you and hope you'll find these resources helpful. If at any point there is some confusion feel free to reach out to Eric or Caleb on Discord or join the 100Devs thread [here.](https://discord.com/channels/735923219315425401/1038482732633825442)
+Welcome to Together! We're excited to have you and hope you'll find these resources helpful. If at any point there is some confusion feel free to reach out to Eric or Caleb on Discord or join the [100Devs thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
 ### Onboarding resources:
 
@@ -8,17 +8,17 @@ Welcome to Together! We're excited to have you and hope you'll find these resour
 
 Together is designed not only to create a product that provides value, but to be a opportunity for learning and group experience. Together is open to all varying skill sets, and encourages peer programming. Get started by following the instructions below and finding an issue that interests you! 
 
-Once you've completed all the tasks below, please join us in Discord. We collaborate out of the 100Devs discord and have a group thread [here.](https://discord.com/channels/735923219315425401/1038482732633825442)
+Once you've completed all the tasks below, please join us in Discord. We collaborate out of the 100Devs discord and have a [group thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
 ### Tools
 - [Visual Studio Code](https://code.visualstudio.com/)
 
 ### Development Machine Setup
-- [Fork and clone repository](https://github.com/Caleb-Cohen/Together/blob/main/docs/CONTRIBUTING.md) to your local computer
+- Fork and clone the repository to your local computer. [(See contributing instructions.)](.github/CONTRIBUTING.md)
 - Complete and store `.env` file in the `server/config` folder
 - `npm install` in the root folder. installs the required dependencies.
 - `npm run build` in the root folder. compiles the build folder. Lint must have no errors for build file command to complete. 
-- `npm run dev-concurrent` in the root folder. Starts the front end and back-end in one terminal.
+- `npm run dev-concurrent` in the root folder. This starts the front-end and back-end in one terminal.
 
 **.env template setup**
 
