@@ -8,7 +8,8 @@ We've created a JSON Test server for stress-testing the events calendar. We use 
 
 You will need to go access [JSON Generator](https://app.json-generator.com/) to generate new data. Our current template for creating JSON data is:
 
-```JG.repeat(20, 30, {
+```
+JG.repeat(20, 30, {
   date: JG.date(new Date(2022, 10, 1), new Date(2022, 11, 31)),
   user: function (){
    return this.title.slice(0, -8)+`#${Math.floor(Math.random()*1000)}`
