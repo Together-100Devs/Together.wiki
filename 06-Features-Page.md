@@ -14,7 +14,7 @@ JG.repeat(30, 40, {
   endDate: function(){
     let startDateVariable  = this.startDate.getTime()
     let randomDays = Math.floor(Math.random()*30*8.64*Math.pow(10,7))
-    if(this.recurringDates.rate === 'No Recurring') { return this.startDate }
+    if(this.recurringDates.rate === 'No Recurring') { return null }
     return new Date(startDateVariable + randomDays)
   },
   user: function (){
