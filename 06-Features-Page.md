@@ -9,14 +9,20 @@ We've created a JSON Test server for stress-testing the events calendar. We use 
 You will need to go access [JSON Generator](https://app.json-generator.com/) to generate new data. Our current template for creating JSON data is:
 
 ```
-JG.repeat(20, 30, {
-  date: JG.date(new Date(2022, 10, 1), new Date(2022, 11, 31)),
+JG.repeat(30, 40, {
+  startDate: JG.date(new Date(2022, 10, 1), new Date(2022, 11, 31)),
+  endDate: function(){
+    let startDateVariable  = this.startDate.getTime()
+    let randomDays = Math.floor(Math.random()*30*8.64*Math.pow(10,7))
+    if(this.recurringDates.rate === 'No Recurring') { return this.startDate }
+    return new Date(startDateVariable + randomDays)
+  },
   user: function (){
    return this.title.slice(0, -8)+`#${Math.floor(Math.random()*1000)}`
   },
   title: JG.firstName()+"'s event",
   endTime: function (){
-  	let currentTime = this.date.getTime()
+  	let currentTime = this.startDate.getTime()
     let randomNum = Math.floor(Math.random()*60*60*1000)
     return new Date(currentTime + randomNum).toLocaleString('en-US',{hour: '2-digit', minute:'2-digit'})
   },
@@ -25,7 +31,7 @@ JG.repeat(20, 30, {
     return new Date()
   },
   startTime: function (){
-    return `${this.date.toLocaleString('en-US',{hour: '2-digit', minute:'2-digit'})}`;
+    return `${this.startDate.toLocaleString('en-US',{hour: '2-digit', minute:'2-digit'})}`;
   },
   description: JG.loremIpsum({units: 'words', count: 10,}),
   recurringDates: {
