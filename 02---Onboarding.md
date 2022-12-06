@@ -17,7 +17,6 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 - Fork and clone the repository to your local computer. [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
 - Complete and store `.env` file in the `server/config` folder
 - `npm install` in the root folder. installs the required dependencies.
-- `npm run build` in the root folder. compiles the build folder. Lint must have no errors for build file command to complete. 
 - `npm run dev-concurrent` in the root folder. This starts the front-end and back-end in one terminal.
 
 **.env template setup**
