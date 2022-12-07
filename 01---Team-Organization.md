@@ -6,6 +6,7 @@
 | Software Architect | TBD | TBD |
 | Full-Stack System Engineer | Eric | intelagense#1958 | 
 | Design Lead | Natalie | Natashka#3565 |
+| Designer | Ana | coast#5240 |
 | Developer | Chanel | InstincDev#9789 |
 | Developer | Matt | Saker Tarsos#7223 |
 | Developer | Joe | KaKo#3766 |
@@ -26,6 +27,12 @@
 - [ ] Maintains software architecture
 - [ ] New developer onboarding
 - [ ] Sets code review process
+
+### Designer
+
+- [ ] Collaborating with product management and engineer to define and implement innovative solutions for product directions, visuals, and experience
+- [ ] Executing all visual design stages from concept to final hand-off
+- [ ] Conceptualizing original ideas that bring simplicity and user friendliness to complex design
 
 ### Developer
 
