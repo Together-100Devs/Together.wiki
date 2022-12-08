@@ -23,6 +23,8 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 
 *Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
 
+You must [create a MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) for development, and [setup a connection string to Mongodb](https://www.mongodb.com/docs/compass/current/connect/).
+
 ```
 - PORT = 2121 (Do not change)
 - DB_STRING = YOUR_DATABASE_URI
