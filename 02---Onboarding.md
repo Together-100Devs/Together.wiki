@@ -23,7 +23,7 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 
 *Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
 
-You must [create a MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) for development, and [setup a connection string to Mongodb](https://www.mongodb.com/docs/compass/current/connect/).
+Keeping `DB_STRING` as `mongodb://127.0.0.1:27017/` will generate an instanced MongoDB in your local. To view your database, you can use [compass](https://www.mongodb.com/products/compass). You can also create a [MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) on [MongoDB.com](MongoDB.com), but would need to update the `DB_String` to [connect to MongoDB](https://www.mongodb.com/docs/compass/current/connect/)
 
 ```
 # Please copy and paste this template into a new .env file instead of removing .example from the file name
@@ -42,9 +42,11 @@ OAUTH_REDIRECT_URL = http://localhost:3000/
 
 - Execute `npm run dev-concurrent-mockServer`
 
-### Accounts
-- [MongoDB Account](https://www.mongodb.com/)
+### Accounts & Downloads
+- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING
+- [Compass](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
 - [Discord Account](https://discord.com/)
+- [NodeJS](https://nodejs.org/en/download/)
 
 | Doc | Overview |
 |--|--|
