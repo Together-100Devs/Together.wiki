@@ -40,7 +40,7 @@ DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
 
 **To start the Test Event API Execute these commands**
 
-- Execute `npm run dev-concurrent-mockServer 
+- Execute `npm run dev-concurrent-mockServer`
 
 ### Accounts
 - [MongoDB Account](https://www.mongodb.com/)
