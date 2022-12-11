@@ -26,14 +26,14 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 You must [create a MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) for development, and [setup a connection string to Mongodb](https://www.mongodb.com/docs/compass/current/connect/).
 
 ```
-# Do not change PORT number. It needs to be 2121
-PORT = 2121 
-DB_STRING = YOUR_DATABASE_URI
-CLOUD_NAME = YOUR_CLOUDINARY_CLOUD_NAME
-API_KEY = YOUR_CLOUDINARY_API_KEY
-API_SECRET = YOUR_CLOUDINARY_API_SECRET
-DISCORD_CLIENT_ID = 1039303417199345684
+# Please copy and paste this template into a new .env file instead of removing .example from the file name
+# Do not change PORT or OAUTH_REDIRECT_URL
+# DB_STRING will create a MongoDB instance on your computer but can be changed to a mongodb.com cluster
+PORT = 2121
+DB_STRING = mongodb://127.0.0.1:27017/
+DISCORD_CLIENT_ID = DISCORD_CLIENT_ID
 DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
+OAUTH_REDIRECT_URL = http://localhost:3000/
 ```
 
 *Contact Eric or Caleb for `DISCORD_CLIENT_SECRET`*
