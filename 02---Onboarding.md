@@ -26,7 +26,8 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 You must [create a MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) for development, and [setup a connection string to Mongodb](https://www.mongodb.com/docs/compass/current/connect/).
 
 ```
-PORT = 2121 (Do not change)
+# Do not change PORT number. It needs to be 2121
+PORT = 2121 
 DB_STRING = YOUR_DATABASE_URI
 CLOUD_NAME = YOUR_CLOUDINARY_CLOUD_NAME
 API_KEY = YOUR_CLOUDINARY_API_KEY
