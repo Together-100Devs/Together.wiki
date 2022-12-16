@@ -3,7 +3,7 @@
 We plan to build the application using MERN. 
 
 ## Architecture Diagram
-![togetherdates drawio](https://user-images.githubusercontent.com/18331781/207844950-2464d0a0-ebe9-4b61-91e4-ef85726bcbf6.svg)
+![togetherdates drawio](https://user-images.githubusercontent.com/18331781/208098837-d5c27773-c9b7-4bf4-9b5a-1f9275c5289e.svg)
 
 ## Technologies
 
