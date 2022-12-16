@@ -41,6 +41,8 @@ OAUTH_REDIRECT_URL = http://localhost:3000/
 
 *Contact Eric or Caleb for `DISCORD_CLIENT_SECRET`*
 
+You do have the option to create your own `DISCORD_CLIENT_ID` `DISCORD_CLIENT_SECRET` by going to [Discord Developer Portal](https://discord.com/developers/docs/intro) but you must set the redirect to `http://localhost:3000/auth/discord/callback` to function.
+
 **To start the Test Event API Execute these commands**
 
 - Execute `npm run dev-concurrent-mockServer`
