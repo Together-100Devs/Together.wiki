@@ -15,10 +15,13 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 - [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
 
 ### Prerequisites 
+
+Anyone is welcome to join Together. If you're a beginner, we ask that you review the documents below before joining an issue. The React Scrima Course does not need to be completed, but having a basic understanding of React is heavily recommended. 
+
 - [Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
 - [Completed Microsoft Introduction to Github](https://www.microsoft.com/en-us/dev-community/Event/Register?eventId=LearnwithLeonstream_ggNxpTZxIzb_&ocid=aid3038567)
 - [Read the Contributing Documents](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
-- [React Scrimba Course (Heavily Recommended)](https://scrimba.com/learn/learnreact)
+- [React Scrimba Course](https://scrimba.com/learn/learnreact)
 
 ### Development Machine Setup
 - Fork the Together repo [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
