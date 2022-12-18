@@ -60,12 +60,13 @@ You do have the option to create your own `DISCORD_CLIENT_ID` `DISCORD_CLIENT_SE
 
 - Execute `npm run dev-concurrent-mockServer`
 
-
+<!--
 | Doc | Overview |
 |--|--|
 | [Engineering Team Introduction](./01-engineering-team-intro.md) | A brief introduction |
 | [Tools](./02-tools.md) | Tools you will need to install on your machine |
 | [Development Machine Setup](./03-development-machine-setup.md) | Development machine setup for this project |
 | [Accounts](./04-accounts.md) | Accounts you will need access to |
+-->
 
 
