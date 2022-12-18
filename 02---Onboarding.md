@@ -13,6 +13,7 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 ### Tools
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
+- [Compass (Recommended)](https://www.mongodb.com/products/compass)
 
 ### Prerequisites 
 
