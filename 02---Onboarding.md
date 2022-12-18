@@ -10,10 +10,12 @@ Together is designed not only to create a product that provides value but to be 
 
 Once you've completed all the tasks below, please join us in Discord. We collaborate from the 100Devs discord and have a [group thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
-### Tools
+### Tools, Accounts & Downloads
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
-- [Compass (Recommended)](https://www.mongodb.com/products/compass)
+- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING
+- [Compass](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
+- [NodeJS](https://nodejs.org/en/download/)
 
 ### Prerequisites 
 
@@ -58,11 +60,6 @@ You do have the option to create your own `DISCORD_CLIENT_ID` `DISCORD_CLIENT_SE
 
 - Execute `npm run dev-concurrent-mockServer`
 
-### Accounts & Downloads
-- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING
-- [Compass](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
-- [Discord Account](https://discord.com/)
-- [NodeJS](https://nodejs.org/en/download/)
 
 | Doc | Overview |
 |--|--|
