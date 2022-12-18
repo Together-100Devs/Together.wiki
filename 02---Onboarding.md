@@ -35,7 +35,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 
 *Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
 
-Keeping `DB_STRING` as `mongodb://127.0.0.1:27017/` will generate an instanced MongoDB in your local. To view your database, you can use [compass](https://www.mongodb.com/products/compass). You can also create a [MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) on [MongoDB.com](MongoDB.com), but would need to update the `DB_String` to [connect to MongoDB.](https://www.mongodb.com/docs/compass/current/connect/)
+Keeping `DB_STRING` as `mongodb://127.0.0.1:27017/` will generate an instanced MongoDB in your local. To view your database, you can use [compass](https://www.mongodb.com/products/compass). You can also create a [MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) on [MongoDB](MongoDB.com), but would need to update the `DB_String` to [connect to MongoDB.](https://www.mongodb.com/docs/compass/current/connect/)
 
 
 <!-- saving this for future edit. allows users to use their own discord. http://localhost:2121/auth/discord/callback -->
