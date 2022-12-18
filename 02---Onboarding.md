@@ -1,17 +1,24 @@
 # New Developer Onboarding
 
-Welcome to Together! We're excited to have you and hope you'll find these resources helpful. If at any point there is some confusion feel free to reach out to Eric or Caleb on Discord or join the [100Devs thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
+Welcome to Together! We're excited to have you and hope you'll find these resources helpful. If at any point there is some confusion, feel free to reach out to Eric or Caleb on Discord or join the [100Devs thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
 ### Onboarding resources:
 
 ### Engineer Team Introduction
 
-Together is designed not only to create a product that provides value, but to be a opportunity for learning and group experience. Together is open to all varying skill sets, and encourages peer programming. Get started by following the instructions below and finding an issue that interests you! 
+Together is designed not only to create a product that provides value but to be an opportunity for learning and group experience. Together is open to all varying skill sets and encourages peer programming. Get started by following the instructions below and finding an issue that interests you! 
 
-Once you've completed all the tasks below, please join us in Discord. We collaborate out of the 100Devs discord and have a [group thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
+Once you've completed all the tasks below, please join us in Discord. We collaborate from the 100Devs discord and have a [group thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
 ### Tools
 - [Visual Studio Code](https://code.visualstudio.com/)
+- [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
+
+### Prerequisites 
+- [Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
+- [Completed Microsoft Introduction to Github](https://www.microsoft.com/en-us/dev-community/Event/Register?eventId=LearnwithLeonstream_ggNxpTZxIzb_&ocid=aid3038567)
+- [Read the Contributing Documents](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
+- [React Scrimba Course (Heavily Recommended)](https://scrimba.com/learn/learnreact)
 
 ### Development Machine Setup
 - Fork the Together repo [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
