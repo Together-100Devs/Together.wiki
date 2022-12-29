@@ -5,6 +5,10 @@ We plan to build the application using MERN.
 ## Architecture Diagram
 ![togetherdates drawio](https://user-images.githubusercontent.com/18331781/208098837-d5c27773-c9b7-4bf4-9b5a-1f9275c5289e.svg)
 
+## File Layout
+
+We are loosely based of the [Bullet Proof React Project Structure](https://github.com/alan2207/bulletproof-react/blob/master/docs/project-structure.md)
+
 ## Technologies
 
 The list of technologies we will use to build the application is as follows:
