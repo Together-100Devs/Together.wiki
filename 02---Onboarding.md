@@ -50,11 +50,14 @@ DB_STRING = mongodb://127.0.0.1:27017/
 DISCORD_CLIENT_ID = 1039303417199345684
 DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
 OAUTH_REDIRECT_URL = http://localhost:3000/
+MOCK_USER=true
+NODE_ENV=development
 ```
 
-*Contact Eric or Caleb for `DISCORD_CLIENT_SECRET`*
+*`DISCORD_CLIENT_SECRET` is not required unless you are needing to test the discord login. With the addition of `MOCK_USER=true` and `NODE_ENV=development` to the .ENV Together will generate a fake user `testuser#1234` for development purposes. If you need `DISCORD_CLIENT_SECRET` contact Chanel, Eric, Matt, or Caleb.*
 
-You do have the option to create your own `DISCORD_CLIENT_ID` `DISCORD_CLIENT_SECRET` by going to [Discord Developer Portal](https://discord.com/developers/docs/intro) but you must set the redirect to `http://localhost:2121/auth/discord/callback` to function to function.
+
+It is not recommended, but you can create your own `DISCORD_CLIENT_ID` `DISCORD_CLIENT_SECRET` by going to [Discord Developer Portal](https://discord.com/developers/docs/intro); you must set the redirect to `http://localhost:2121/auth/discord/callback` for Together to function.
 
 **To start the Test Event API Execute these commands**
 
