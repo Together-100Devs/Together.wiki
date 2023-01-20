@@ -54,10 +54,10 @@ MOCK_USER=true
 NODE_ENV=development
 ```
 
-*`DISCORD_CLIENT_SECRET` is not required unless you test the discord login. `MOCK_USER=true` and `NODE_ENV=development` allow Together to generate a fake user `testuser#1234` for development purposes. If you need `DISCORD_CLIENT_SECRET`, contact Chanel, Eric, Matt, or Caleb.*
+*`DISCORD_CLIENT_SECRET` is not required unless you need to test the discord login. `MOCK_USER=true` and `NODE_ENV=development` allow Together to generate a fake user `testuser#1234` for development purposes. If you need `DISCORD_CLIENT_SECRET`, contact Chanel, Eric, Matt, or Caleb.*
 
 
-It is not recommended, but you can create your own `DISCORD_CLIENT_ID` `DISCORD_CLIENT_SECRET` by going to [Discord Developer Portal](https://discord.com/developers/docs/intro); you must set the redirect to `http://localhost:2121/auth/discord/callback` for Together to function.
+It is not recommended for beginners, but you can create your own `DISCORD_CLIENT_ID` and `DISCORD_CLIENT_SECRET` by going to [Discord Developer Portal](https://discord.com/developers/docs/intro); you must set the redirect to `http://localhost:2121/auth/discord/callback` for Together to function.
 
 **To start the Test Event API, execute this command:**
 
