@@ -13,7 +13,7 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 ## Tools, Accounts & Downloads
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
-- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING (see [below](###.env-template-setup))
+- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING (see [below](###env-template-setup))
 - [Compass](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
 - [NodeJS](https://nodejs.org/en/download/)
 
@@ -33,7 +33,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 - `npm install` in the root folder. installs the required dependencies.
 - `npm run dev-concurrent` in the root folder. This starts the front-end and back-end in one terminal.
 
-### .env template setup
+### env template setup
 
 *Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
 
