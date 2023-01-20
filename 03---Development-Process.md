@@ -3,8 +3,8 @@
 The application is developed using a modified Feature model. Developers cannot commit to **main** branch.  All features are developed in feature branches. A feature can then be merged into development using Pull/merge request. The development branch is then merged into main once the feature is complete. 
 
 All branches must be named using the following conventions :
- - `feature/issue-{number}` : use for application new features 
- - `bugfix/issue-{number}` : use for fixing application bugs / issues 
+ - `feature/issue-{issue number}` : use for application new features 
+ - `bugfix/issue-{issue number}` : use for fixing application bugs / issues 
 
  examples :
  - feature/issue-15469
