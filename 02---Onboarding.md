@@ -2,22 +2,22 @@
 
 Welcome to Together! We're excited to have you and hope you'll find these resources helpful. If at any point there is some confusion, feel free to reach out to Eric or Caleb on Discord or join the [100Devs thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
-### Onboarding resources:
+## Onboarding resources:
 
-### Engineer Team Introduction
+## Engineer Team Introduction
 
 Together is designed not only to create a product that provides value but to be an opportunity for learning and group experience. Together is open to all varying skill sets and encourages peer programming. Get started by following the instructions below and finding an issue that interests you! 
 
 Once you've completed all the tasks below, please join us in Discord. We collaborate from the 100Devs discord and have a [group thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
-### Tools, Accounts & Downloads
+## Tools, Accounts & Downloads
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
-- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING
+- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING (see [below](###.env-template-setup))
 - [Compass](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
 - [NodeJS](https://nodejs.org/en/download/)
 
-### Prerequisites 
+## Prerequisites 
 
 Anyone is welcome to join Together. If you're a beginner, we ask that you review the documents below before joining an issue. The React Scribma Course does not need to be completed, but having a basic understanding of React is heavily recommended. 
 
@@ -26,14 +26,14 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 - [Read the Contributing Documents](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
 - [React Scrimba Course](https://scrimba.com/learn/learnreact)
 
-### Development Machine Setup
+## Development Machine Setup
 - Fork the Together repo [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
 - Clone the forked repository to your local computer. [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
 - Complete and store `.env` file in the `server/config` folder
 - `npm install` in the root folder. installs the required dependencies.
 - `npm run dev-concurrent` in the root folder. This starts the front-end and back-end in one terminal.
 
-**.env template setup**
+### .env template setup
 
 *Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
 
