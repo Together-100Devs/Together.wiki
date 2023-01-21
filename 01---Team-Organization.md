@@ -3,13 +3,13 @@
 | Role               | Name   | Discord   | Subject Matter Expert (Related to Together) |
 | ------------------ | ------ | ------- | ------- | 
 | Team Lead   | Caleb | Caleb#9822 |
+| Maintainer | Chanel | InstincDev#9789 | React, Onboarding |
+| Maintainer | Matt | Saker Tarsos#7223 | React, Onboarding |
 | Software Architect | TBD | TBD |
 | Full-Stack System Engineer | Eric | intelagense#1958 | 
 | Design Lead | Natalie | Natashka#3565 | Design & Figma |
-| Designer | Ana | coast#5240 |
-| Developer | Chanel | InstincDev#9789 |
-| Developer | Matt | Saker Tarsos#7223 |
-| Developer | Joe | KaKo#3766 |
+| Designer | Ana | coast#5240 | 
+| Developer | Joe | KaKo#3766 | React, Onboading, Git | 
 | Developer | Isaac | egglitty#9573 | JavaScript, TypeScript, React |
 | Scrum Master | Trizz | TrizzIzBizy2#7686
 
@@ -20,6 +20,12 @@
 - [ ] Responsible for the project vision
 - [ ] Owns end-to-end delivery of the project
 - [ ] Owns project delivery plan
+
+### Maintainer
+
+- [ ] Reviewing and merging pull requests from contributors
+- [ ] Ensuring that the code in the repository adheres to any established coding standards or conventions
+- [ ] Communicating with users and contributors to provide support and guidance
 
 ### Software Architect
 
