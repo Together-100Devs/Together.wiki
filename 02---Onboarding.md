@@ -11,10 +11,12 @@ Together is designed not only to create a product that provides value but to be 
 Once you've completed all the tasks below, please join us in Discord. We collaborate from the 100Devs discord and have a [group thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
 ## Tools, Accounts & Downloads
+- [GitHub account](https://github.com/join)
+- Git installed and setup. Guide for [Mac](https://www.youtube.com/watch?v=hMEyBtsuAJE) & [Windows](https://www.youtube.com/watch?v=2j7fD92g-gE)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
-- [MongoDB Account:](https://www.mongodb.com/) Only required if not using `mongodb://127.0.0.1:27017/` as your DB_STRING (see [below](#env-template-setup))
-- [Compass](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
+- [Compass **(Recommended)**](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
+- [MongoDB Account: **(Optional)**](https://www.mongodb.com/) Only required if not using Compass. You will need to change your DB_STRING `mongodb://127.0.0.1:27017/` as your DB_STRING (see [below](#env-template-setup))
 - [NodeJS](https://nodejs.org/en/download/)
 
 ## Prerequisites 
