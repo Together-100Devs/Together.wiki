@@ -5,7 +5,7 @@
 | Team Lead   | Caleb | Caleb#9822 |
 | Software Architect | TBD | TBD |
 | Full-Stack System Engineer | Eric | intelagense#1958 | 
-| Design Lead | Natalie | Natashka#3565 | 
+| Design Lead | Natalie | Natashka#3565 | Design & Figma |
 | Designer | Ana | coast#5240 |
 | Developer | Chanel | InstincDev#9789 |
 | Developer | Matt | Saker Tarsos#7223 |
