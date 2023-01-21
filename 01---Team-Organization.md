@@ -1,7 +1,7 @@
 # Together Team Structure
 
-| Role               | Name   | Discord   | Subject Matter Expert (Related to Together) | Subject Matter Expert (Other) | 
-| ------------------ | ------ | ------- | ------- | ------- | 
+| Role               | Name   | Discord   | Subject Matter Expert (Related to Together) |
+| ------------------ | ------ | ------- | ------- | 
 | Team Lead   | Caleb | Caleb#9822 |
 | Software Architect | TBD | TBD |
 | Full-Stack System Engineer | Eric | intelagense#1958 | 
@@ -10,7 +10,7 @@
 | Developer | Chanel | InstincDev#9789 |
 | Developer | Matt | Saker Tarsos#7223 |
 | Developer | Joe | KaKo#3766 |
-| Developer | Isaac | egglitty#9573 | JavaScript, TypeScript, React | Python, Django, SQL |
+| Developer | Isaac | egglitty#9573 | JavaScript, TypeScript, React |
 | Scrum Master | Trizz | TrizzIzBizy2#7686
 
 ## Responsibilities
