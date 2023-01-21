@@ -2,7 +2,7 @@
 
 | Role               | Name   | Discord   | Subject Matter Expert (Related to Together) |
 | ------------------ | ------ | ------- | ------- | 
-| Team Lead   | Caleb | Caleb#9822 |
+| Team Lead   | Caleb | Caleb#9822 | Git | 
 | Maintainer | Chanel | InstincDev#9789 | React, Onboarding |
 | Maintainer | Matt | Saker Tarsos#7223 | React, Onboarding |
 | Software Architect | TBD | TBD |
