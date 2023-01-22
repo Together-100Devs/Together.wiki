@@ -1,5 +1,7 @@
 # Together Team Structure
 
+Listed below is the current team of Together. While we recommend questions start in [Together's Discord Thread](https://discord.com/channels/735923219315425401/1038482732633825442), you can always reach out to team members directly. We've included a list of subject matters each individual will be best to answer.
+
 | Role               | Name   | Discord   | Subject Matter Expert (Related to Together) |
 | ------------------ | ------ | ------- | ------- | 
 | Team Lead   | Caleb | Caleb#9822 | Git | 
