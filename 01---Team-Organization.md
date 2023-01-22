@@ -12,7 +12,8 @@ Listed below is the current team of Together. While we recommend questions start
 | Design Lead | Natalie | Natashka#3565 | Design & Figma |
 | Designer | Ana | coast#5240 | 
 | Developer | Joe | KaKo#3766 | React, Onboading, Git | 
-| Developer | Isaac | egglitty#9573 | JavaScript, TypeScript, React |
+| Developer | Isaac | egglitty#9573 | JavaScript, React, Onboarding, System Architecture, Github |
+| Developer | Rick | constantRic#2670 | JavaScript, React, Backend | 
 | TBD | Lucious | brotahman#7165 | React, Github, Onboarding | 
 | Scrum Master | Trizz | TrizzIzBizy2#7686
 
