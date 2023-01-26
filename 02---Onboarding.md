@@ -11,7 +11,7 @@ Together is designed not only to create a product that provides value but to be 
 Once you've completed all the tasks below, please join us in Discord. We collaborate from the 100Devs discord and have a [group thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
 ## Tools, Accounts & Downloads
-- [GitHub account](https://github.com/join)
+- <a href="https://github.com/join" target="_blank">GitHub account</a>
 - Git installed and setup. Guide for [Mac](https://www.youtube.com/watch?v=hMEyBtsuAJE) & [Windows](https://www.youtube.com/watch?v=2j7fD92g-gE)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Discord](https://discord.com/) & Joined [100 Devs](https://discord.gg/100devs)
