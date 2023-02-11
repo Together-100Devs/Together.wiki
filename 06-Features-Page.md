@@ -153,11 +153,6 @@ Utilizing Cypress has a brought in a fair bit of new files. Here's an explanatio
       - The expected network requests are made to the backend
       - Created events are instantly shown on the calendar
 
-| Doc | Overview |
-|--|--|
-| [JSON Test Server Summary](./01-JSON-test-server-summary-team.md) | A brief summary |
-| [Generating new JSON Test Data](./02-generating-new-JSON-test-data.md) | How to generate new Json Test Data |
-| [JSON Test Server Setup](./03-JSON-test-server-setup.md) | How to start a new JSON Test Server |
 
 
 
