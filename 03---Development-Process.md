@@ -12,6 +12,7 @@ All branches must be named using the following conventions :
 
  Developers should follow the following steps :
   - Updated the `development` : `git pull origin development`
+    - It is generally advised to keep your branch consistently up to date with development
   - create feature branch : `git checkout -b feature/issue-15469`
   - Develop the specified requirements
   - commit and Push the code
