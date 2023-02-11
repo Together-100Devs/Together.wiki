@@ -1,4 +1,4 @@
-# Features Page
+# Testing
 
 ### Summary
 We utilize testing to aid in the review process. Cypress is used for the code coverage, and Nock for intercepting Discord OAuth2 requests.
