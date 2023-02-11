@@ -9,12 +9,9 @@ After forking Together and pulling it into your local dev environment, testing i
 executing `test-frontend` will start the tests immediately. `dev-frontend-test` require some simple but additional setup. To utilize `dev-frontend-test`
 
 - Execute `npm run dev-frontend-test`
-- Select E2E testing
-<img width="1196" alt="Screenshot 2023-02-11 at 1 22 34 PM" src="https://user-images.githubusercontent.com/75268174/218277225-b8718f39-ff9c-4c6c-a4b3-5325633913a4.png">
-- Select a preferred browser
-<img width="1196" alt="Screenshot 2023-02-11 at 1 23 14 PM" src="https://user-images.githubusercontent.com/75268174/218277249-64988646-56c0-401c-aad7-544bc0a52368.png">
-- Run specs
-<img width="1301" alt="Screenshot 2023-02-11 at 1 23 49 PM" src="https://user-images.githubusercontent.com/75268174/218277428-eed6e1fc-d386-4015-84da-9af97167604f.png">
+- Select E2E testing <img width="1196" alt="Screenshot 2023-02-11 at 1 22 34 PM" src="https://user-images.githubusercontent.com/75268174/218277225-b8718f39-ff9c-4c6c-a4b3-5325633913a4.png">
+- Select a preferred browser <img width="1196" alt="Screenshot 2023-02-11 at 1 23 14 PM" src="https://user-images.githubusercontent.com/75268174/218277249-64988646-56c0-401c-aad7-544bc0a52368.png">
+- Run specs <img width="1301" alt="Screenshot 2023-02-11 at 1 23 49 PM" src="https://user-images.githubusercontent.com/75268174/218277428-eed6e1fc-d386-4015-84da-9af97167604f.png">
 
 
 ### How Mocking Works
