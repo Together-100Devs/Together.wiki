@@ -167,13 +167,22 @@ Now that you have the copy, you will need access to the feature branch related t
 
    `git commit -m "fixed a thingy"` perform the commit.
 
-6. Push the changes to your fork on GitHub
+6. Execute testing to ensure your code fits code standards and compliance
+
+   `npm run lint`
+
+   `npm run test-frontend` or `npm dev-frontend-tests`*
+
+   *Review [Testing Wiki Page](https://github.com/Together-100Devs/Together/wiki/06-Testing) for more information on how testing works. 
+
+
+7. Push the changes to your fork on GitHub
 
    Typing `git push` will not work by itself but will show you what command you need to enter. An example shorthand of that command is 
    `git push -u origin a-descriptive-branch-name`
    Which will push the code from your origin (your local device) to the correct branch upstream (your GitHub fork.)
 
-7. You must head back to GitHub.com to create a pull request.
+8. You must head back to GitHub.com to create a pull request.
 
 #### Pull requests
 
