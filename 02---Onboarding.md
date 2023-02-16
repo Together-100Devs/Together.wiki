@@ -18,6 +18,7 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 - [Compass **(Recommended)**](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
 - [MongoDB Account: **(Optional)**](https://www.mongodb.com/) Only required if not using Compass. You will need to change your DB_STRING `mongodb://127.0.0.1:27017/` as your DB_STRING (see [below](#env-template-setup))
 - [NodeJS](https://nodejs.org/en/download/)
+  - Together utilizes 16.16.0. [NVM](https://github.com/nvm-sh/nvm#install--update-script) is a nice package for switching between versions.
 
 ## Prerequisites 
 
