@@ -19,7 +19,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 
 - [Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
 - [Completed Microsoft Introduction to Github](https://www.microsoft.com/en-us/dev-community/Event/Register?eventId=LearnwithLeonstream_ggNxpTZxIzb_&ocid=aid3038567)
-- [Read the Contributing Documents](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
+- [Read the Contributing Documents](https://github.com/Caleb-Cohen/Together/blob/main/.github/CONTRIBUTING.md)
 - [React Scrimba Course](https://scrimba.com/learn/learnreact)
 ## Together GitFlow Structure
 
@@ -68,13 +68,11 @@ gitGraph
 
 >💡 (Don't be intimidated by this graph. It also confuses most of us.)
 
-We are currently using a GitFlow-inspired workflow. GitFlow allows the production server to remain online and stable as contributors work on adding features and fixing bugs.
+We are currently using a GitHub-flow. GitHub-flow allows the production server to remain online and stable as contributors work on adding features and fixing bugs.
 
-The `main` branch is for stable production code. This branch is the working version of the Together app. 
+The `main` branch is for stable production code. This branch is the working version and the main branch of the Together app. 
 
-The `development` branch is a stable branch for testing code on the server before merging into main. `development` is also the default branch when forking the project.
-
-Multiple `feature` branches can be checked out from the `development` branch. These `feature` branches are tied to various issues and are used to add new code. When ready, The `feature` branches are tested and merged into the `development` branch before the `development` branch is merged into `main.`
+Multiple `feature` branches can be checked out from the `main` branch. These `feature` branches are tied to various issues and are used to add new code. When ready, The `feature` branches are tested and merged into the `main` branch.
 
 ## Issues
 
@@ -85,13 +83,13 @@ Together's progress and milestones are split into separate, distinct issues. You
 There are two ways to discover issues.
 
 ### Issues Tab
-![Screenshot of Issues tab on GitHub with example issues representing various stages of a project](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-issues-tab.jpg)
+![Screenshot of Issues tab on GitHub with example issues representing various stages of a project](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-issues-tab.jpg)
 The [Issues tab](https://github.com/Caleb-Cohen/Together/issues) contains all of the issues that are currently in progress, planned to be worked on, or need further review. 
 
 ### Projects Tab
-![Screenshot of Projects tab on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-projects-tab.jpg)  
+![Screenshot of Projects tab on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-projects-tab.jpg)  
 ---
-![Screenshot of Projects view on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-projects-view.jpg)
+![Screenshot of Projects view on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-projects-view.jpg)
 A [project management board](https://github.com/users/Caleb-Cohen/projects/1) also exists for this project on GitHub. The project management board contains relevant issues to advance the project to the next milestone or release.
 
 >Issues will also be created for any bugs discovered in the project. (Minor fixes and typos do not typically require an issue and can be corrected directly in a pull request with a detailed description.)
@@ -104,13 +102,13 @@ Use the following process to make changes after an issue has been assigned to yo
 
 #### Forking
 
-1. Navigate to the Together project at https://github.com/Caleb-Cohen/Together.
+1. Navigate to the [Together Project](https://github.com/Together-100Devs/Together).
 2. Click Fork. [Difference between forking and cloning a repo](https://www.youtube.com/watch?v=6YQxkxw8nhE)
-![Screenshot of fork button on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-fork-button.jpg)
+![Screenshot of fork button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-fork-button.jpg)
 4. Click Create fork.  
-![Screenshot of create fork button on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-create-fork.jpg)
+![Screenshot of create fork button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-create-fork.jpg)
 
->💡 Your new fork will include the `development` branch as the default branch.
+>💡 Your new fork will include the `main` branch as the default branch.
 
 #### Cloning your fork
 Now that you have a personal fork of the project on GitHub, you will be able to clone the fork to your computer. These instructions will cover cloning using the HTTPS Personal access token method.
@@ -118,10 +116,10 @@ Now that you have a personal fork of the project on GitHub, you will be able to 
 1. On GitHub, navigate to your fork of the Together repository.
 
 2. Above the list of files, click  Code.  
-![Screenshot of code button on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-code-button.jpg)
+![Screenshot of code button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-code-button.jpg)
 
 3. Click the clipboard icon to copy the URL for the repository.  
-![screenshot of clipboard icon on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-code-clipboard.jpg)
+![screenshot of clipboard icon on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-code-clipboard.jpg)
 
 4. Open a terminal on your system.
 
@@ -188,11 +186,11 @@ Now that you have the copy, you will need access to the feature branch related t
 
 1. Visit your fork on GitHub, and a new button should appear, allowing you to create the pull request
 
-   ![screenshot of "Compare & pull request" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-pull-request.jpg)
+   ![screenshot of "Compare & pull request" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-pull-request.jpg)
 
 2. Write a description describing the changes you made, then click "Create pull request"
 
-   ![screenshot of "Create pull request" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-pull-request-button.jpg)
+   ![screenshot of "Create pull request" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-pull-request-button.jpg)
 
 > 💡 You can link your PR back to the issue it addresses by mentioning the issue ID number in the description box. Include a "closing" keyword if your PR completely resolves the issue mentioned GitHub will automatically close the issue upon merging the PR.
 
@@ -227,6 +225,6 @@ When there are open pull requests, team members can merge them into the repo. Tr
 
 #### Syncing your fork on GitHub
 
-![screenshot of "Sync fork" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/development/.github/assets/contributing-sync-fork.jpg)
+![screenshot of "Sync fork" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-sync-fork.jpg)
 
 Keep your fork up to date after any pull requests are merged by clicking on "Sync fork" on your forked repository. This will help avoid merge conflicts the next time you submit a pull request.
