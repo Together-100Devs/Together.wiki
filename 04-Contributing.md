@@ -28,26 +28,21 @@ This graph approximates the structure of the official repository and some exampl
 %% The graph doesn't render in the GitHub mobile app or in code editors.
 %% Enjoy this ASCII art instead.
 %%
-%%               MVP               v1.0
-%% main        o--o-----------------o 
-%%                 \               / 
-%% development      o---------o---o
+%%               MVP              v1.0
+%% main        o--o------------o---o
+%%                 \          /   /
 %%                  |\       /   /
 %% a_new_feature    | o--o--o   /
 %%                  \          /
-%% another_feature   o--o--o--o 
+%% another_feature   o--o--o--o
 %%
 %%{init: { 'logLevel': 'debug', 'theme': 'default' , 'themeVariables': {
               'commitLabelColor': '#ff0000',
               'commitLabelBackground': '#00ff00',
               'tagLabelFontSize': '16px'
        } } }%%
-       
 gitGraph
   commit tag: "MVP"
-  commit
-  branch development
-  checkout development
   commit
   branch a_new_feature
   branch another_feature
@@ -56,14 +51,13 @@ gitGraph
   commit
   commit
   checkout another_feature
-  checkout development
+  checkout main
   merge a_new_feature
   checkout another_feature
   commit
-  checkout development
-  merge another_feature
   checkout main
-  merge development tag: "v1.0"
+  merge another_feature
+  commit tag: "v1.0"
 ```
 
 >💡 (Don't be intimidated by this graph. It also confuses most of us.)
