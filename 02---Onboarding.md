@@ -33,7 +33,8 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 - Fork the Together repo [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
 - Clone the forked repository to your local computer. [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
 - Complete and store `.env` file in the `server/config` folder
-- `npm install` in the root folder. installs the required dependencies.
+- Execute `node -v` and ensure you're on version 16.16.0. You can utilize [NVM](https://github.com/nvm-sh/nvm) to utilize 16.16.0. 
+- Execute `npm install` in the root folder.
 - `npm run dev-concurrent` in the root folder. This starts the front-end and back-end in one terminal.
 
 ### .env template setup
