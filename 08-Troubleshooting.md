@@ -6,12 +6,8 @@
   <details>
     <summary>Issue 1</summary>
 
-    - Sub-issue 1.1
-    - Sub-issue 1.2
   </details>
 
-  - Issue 2
-  - Issue 3
 </details>
 
 <details>
