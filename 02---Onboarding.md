@@ -30,8 +30,8 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 - [React Scrimba Course](https://scrimba.com/learn/learnreact)
 
 ## Development Machine Setup
-- Fork the Together repo [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
-- Clone the forked repository to your local computer. [(See contributing instructions.)](https://github.com/Caleb-Cohen/Together/blob/development/.github/CONTRIBUTING.md)
+- Fork the Together repo [(See contributing instructions.)](https://github.com/Together-100Devs/Together/wiki/04-Contributing)
+- Clone the forked repository to your local computer. [(See contributing instructions.)](https://github.com/Together-100Devs/Together/wiki/04-Contributing)
 - Complete and store `.env` file in the `server/config` folder
 - Execute `node -v` and ensure you're on version 16.16.0. You can utilize [NVM](https://github.com/nvm-sh/nvm) to utilize 16.16.0. 
 - Execute `npm install` in the root folder.
