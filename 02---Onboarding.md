@@ -50,12 +50,14 @@ Keeping `DB_STRING` as `mongodb://127.0.0.1:27017/` will generate an instanced M
 # Do not change PORT or OAUTH_REDIRECT_URL
 # DB_STRING will create a MongoDB instance on your computer but can be changed to a mongodb.com cluster
 PORT = 2121
+DEV_DB_STRING=mongodb://127.0.0.1:27017/
 DB_STRING = mongodb://127.0.0.1:27017/
 DISCORD_CLIENT_ID = 1039303417199345684
 DISCORD_CLIENT_SECRET = DISCORD_CLIENT_SECRET
 OAUTH_REDIRECT_URL = http://localhost:3000/
 MOCK_USER=true
 NODE_ENV=development
+ESLINT_NO_DEV_ERRORS=true
 ```
 
 *`DISCORD_CLIENT_SECRET` is not required unless you need to test the discord login. `MOCK_USER=true` and `NODE_ENV=development` allow Together to generate a fake user `testuser#1234` for development purposes. If you need `DISCORD_CLIENT_SECRET`, contact Chanel, Eric, Matt, or Caleb.*
