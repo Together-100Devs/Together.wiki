@@ -30,7 +30,7 @@ Let's go over what each one does
 4. `format`: this command again runs `prettier` but this time with the `--write` flag which tells prettier to try and automatically fix the file and replace the original
 
 ## How to lint?
-You can, of course, run any of the previously mentioned scripts whenever you like to verify that your code matches the standards for the project, but fortunately there is some more configurations in place to make this process mostly automatic.
+You can, of course, run any of the previously mentioned scripts whenever you like to verify that your code matches the standards for the project, but fortunately there are some more configurations in place to make this process mostly automatic.
 
 ### Pre-commit
 Together is configured to automatically lint any code before you make a commit by using a `pre-commit` hook. This is a feature of Git. You can learn more about Git hooks in general from the Pro Git book chapter [8.3 Customizing Git - Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks), but all you really need to know is that this feature of Git allows us to create a script that will run every time you perform a particular operation with Git. Because we will be using a _pre-commit_ hook, our linting script runs as soon as we run `git commit`. If the script fails or returns an error, the commit will not take place.
