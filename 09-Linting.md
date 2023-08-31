@@ -26,8 +26,8 @@ In Together's [`package.json`](https://github.com/Together-100Devs/Together/blob
 Let's go over what each one does
 1. `lint`: This command runs the `eslint` program on the current directory (which is the project's root directory), then if it succeeds, the `prettier` command is run. We define the `prettier` command just below.
 2. `lint:fix`: This command runs `eslint` again, but this time with the `--fix` flag, which tells `eslint` to automatically try to fix any files that don't follow the rules defined in `.eslintrc` and replace the original
-3. `prettier`: This command runs the `prettier` program with the `--check` flag, which only tells prettier to only check for files that violate one of the rules in `.prettierrc`, so no files are changed; we get an output of warnings or errors in the console.
-4. `format`: This command again runs `prettier` but this time with the `--write` flag, which tells prettier to try and automatically fix the file and replace the original
+3. `prettier`: This command runs the `prettier` program with the `--check` flag, which only tells prettier to check for files that violate one of the rules in `.prettierrc`, so no files are changed; we get an output of warnings or errors in the console.
+4. `format`: This command again runs `prettier` but this time with the `--write` flag, which tells prettier to automatically fix the file and replace the original
 
 ## How to lint?
 You can run any of the previously mentioned scripts whenever you like to verify that your code matches the standards for the project; fortunately, some configurations are in place to make this process mostly automatic.
