@@ -25,8 +25,8 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 Anyone is welcome to join Together. If you're a beginner, we ask that you review the documents below before joining an issue. The React Scrimba Course does not need to be completed, but having a basic understanding of React is heavily recommended. 
 
 - [Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
-- [Completed Microsoft Introduction to Github](https://www.microsoft.com/en-us/dev-community/Event/Register?eventId=LearnwithLeonstream_ggNxpTZxIzb_&ocid=aid3038567)
-- [Read the Contributing Documents](https://github.com/Together-100Devs/Together/blob/development/.github/CONTRIBUTING.md)
+- [Completed Microsoft Introduction to Github](https://learn.microsoft.com/en-us/training/modules/introduction-to-github/?eventId=LearnwithLeonstream_ggNxpTZxIzb_&ocid=aid3038567)
+- [Read the Contributing Documents](https://github.com/Together-100Devs/Together/blob/main/.github/CONTRIBUTING.md)
 - [React Scrimba Course](https://scrimba.com/learn/learnreact)
 
 ## Development Machine Setup
