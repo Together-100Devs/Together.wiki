@@ -1,3 +1,4 @@
+
 # How to contribute
 
 Welcome to this Beginner-friendly instructional guide for individual contributors and team members working on the Together project!
@@ -19,7 +20,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 
 - [Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
 - [Completed Microsoft Introduction to Github](https://www.microsoft.com/en-us/dev-community/Event/Register?eventId=LearnwithLeonstream_ggNxpTZxIzb_&ocid=aid3038567)
-- [Read the Contributing Documents](https://github.com/Caleb-Cohen/Together/blob/main/.github/CONTRIBUTING.md)
+- [Read the Contributing Documents](https://github.com/Together-100Devs/Together/blob/main/.github/CONTRIBUTING.md)
 - [React Scrimba Course](https://scrimba.com/learn/learnreact)
 ## Together GitFlow Structure
 
@@ -77,13 +78,13 @@ Together's progress and milestones are split into separate, distinct issues. You
 There are two ways to discover issues.
 
 ### Issues Tab
-![Screenshot of Issues tab on GitHub with example issues representing various stages of a project](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-issues-tab.jpg)
-The [Issues tab](https://github.com/Caleb-Cohen/Together/issues) contains all of the issues that are currently in progress, planned to be worked on, or need further review. 
+![Screenshot of Issues tab on GitHub with example issues representing various stages of a project](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-issues-tab.jpg)
+The [Issues tab](https://github.com/Together-100Devs/Together/issues) contains all of the issues that are currently in progress, planned to be worked on, or need further review. 
 
 ### Projects Tab
-![Screenshot of Projects tab on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-projects-tab.jpg)  
+![Screenshot of Projects tab on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-projects-tab.jpg)  
 ---
-![Screenshot of Projects view on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-projects-view.jpg)
+![Screenshot of Projects view on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-projects-view.jpg)
 A [project management board](https://github.com/users/Caleb-Cohen/projects/1) also exists for this project on GitHub. The project management board contains relevant issues to advance the project to the next milestone or release.
 
 >Issues will also be created for any bugs discovered in the project. (Minor fixes and typos do not typically require an issue and can be corrected directly in a pull request with a detailed description.)
@@ -98,9 +99,9 @@ Use the following process to make changes after an issue has been assigned to yo
 
 1. Navigate to the [Together Project](https://github.com/Together-100Devs/Together).
 2. Click Fork. [Difference between forking and cloning a repo](https://www.youtube.com/watch?v=6YQxkxw8nhE)
-![Screenshot of fork button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-fork-button.jpg)
+![Screenshot of fork button on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-fork-button.jpg)
 4. Click Create fork.  
-![Screenshot of create fork button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-create-fork.jpg)
+![Screenshot of create fork button on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-create-fork.jpg)
 
 >💡 Your new fork will include the `main` branch as the default branch.
 
@@ -110,10 +111,10 @@ Now that you have a personal fork of the project on GitHub, you will be able to 
 1. On GitHub, navigate to your fork of the Together repository.
 
 2. Above the list of files, click  Code.  
-![Screenshot of code button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-code-button.jpg)
+![Screenshot of code button on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-code-button.jpg)
 
 3. Click the clipboard icon to copy the URL for the repository.  
-![screenshot of clipboard icon on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-code-clipboard.jpg)
+![screenshot of clipboard icon on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-code-clipboard.jpg)
 
 4. Open a terminal on your system.
 
@@ -130,7 +131,7 @@ Now that you have a personal fork of the project on GitHub, you will be able to 
 Now that you have the copy, you will need access to the feature branch related to your issue to create a local working branch to write your code.
 
 1. Set upstream to track the remote repository containing the original repo. (Not just your fork.)  
-`git remote add upstream https://github.com/Caleb-Cohen/Together.git`
+`git remote add upstream https://github.com/Together-100Devs/Together.git`
 
 2. Use this command to fetch the list of remote branches.  
 `git fetch upstream`
@@ -180,11 +181,11 @@ Now that you have the copy, you will need access to the feature branch related t
 
 1. Visit your fork on GitHub, and a new button should appear, allowing you to create the pull request
 
-   ![screenshot of "Compare & pull request" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-pull-request.jpg)
+   ![screenshot of "Compare & pull request" button on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-pull-request.jpg)
 
 2. Write a description describing the changes you made, then click "Create pull request"
 
-   ![screenshot of "Create pull request" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-pull-request-button.jpg)
+   ![screenshot of "Create pull request" button on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-pull-request-button.jpg)
 
 > 💡 You can link your PR back to the issue it addresses by mentioning the issue ID number in the description box. Include a "closing" keyword if your PR completely resolves the issue mentioned GitHub will automatically close the issue upon merging the PR.
 
@@ -219,6 +220,6 @@ When there are open pull requests, team members can merge them into the repo. Tr
 
 #### Syncing your fork on GitHub
 
-![screenshot of "Sync fork" button on GitHub](https://github.com/Caleb-Cohen/Together/raw/main/.github/assets/contributing-sync-fork.jpg)
+![screenshot of "Sync fork" button on GitHub](https://github.com/Together-100Devs/Together/raw/main/.github/assets/contributing-sync-fork.jpg)
 
 Keep your fork up to date after any pull requests are merged by clicking on "Sync fork" on your forked repository. This will help avoid merge conflicts the next time you submit a pull request.
