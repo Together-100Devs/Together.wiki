@@ -18,7 +18,7 @@ Once you've completed all the tasks below, please join us in Discord. We collabo
 - [Compass **(Recommended)**](https://www.mongodb.com/products/compass) or similar MongoDB GUI if using `mongodb://127.0.0.1:27017/` as your DB_STRING
 - [MongoDB Account: **(Optional)**](https://www.mongodb.com/) Only required if not using Compass. You will need to change your DB_STRING `mongodb://127.0.0.1:27017/` as your DB_STRING (see [below](#env-template-setup))
 - [NodeJS](https://nodejs.org/en/download/)
-  - Together utilizes version 16.16.0. [NVM](https://github.com/nvm-sh/nvm#install--update-script) is a nice package for switching between versions.
+  - Together utilizes version 22.14.0. [NVM](https://github.com/nvm-sh/nvm#install--update-script) is a nice package for switching between versions.
 
 ## Prerequisites 
 
@@ -33,7 +33,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 - Fork the Together repo [(See contributing instructions.)](https://github.com/Together-100Devs/Together/wiki/04-Contributing)
 - Clone the forked repository to your local computer. [(See contributing instructions.)](https://github.com/Together-100Devs/Together/wiki/04-Contributing)
 - Complete and store `.env` file in the `server/config` folder
-- Execute `node -v` and ensure you're on version 16.16.0. You can utilize [NVM](https://github.com/nvm-sh/nvm) to utilize 16.16.0. 
+- Execute `node -v` and ensure you're on version 22.14.0. You can utilize [NVM](https://github.com/nvm-sh/nvm) to utilize 22.14.0. 
 - Execute `npm install` in the root folder.
 - `npm run dev-concurrent` in the root folder. This starts the front-end and back-end in one terminal.
 
