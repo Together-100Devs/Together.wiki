@@ -59,15 +59,31 @@ MOCK_USER=true
 NODE_ENV=development
 ESLINT_NO_DEV_ERRORS=true
 ```
+**Update**: 
+This currently does not work as expected. If you need to test a user, you will need to ask for keys or skip to below on how to set up your own.  
+*`DISCORD_CLIENT_SECRET` is not required unless you need to test the discord login. `MOCK_USER=true` and `NODE_ENV=development` allow Together to generate a fake user `testuser#1234` for development purposes. If you need `DISCORD_CLIENT_SECRET`, contact Eric, Dylan, or Emme.*
 
-*`DISCORD_CLIENT_SECRET` is not required unless you need to test the discord login. `MOCK_USER=true` and `NODE_ENV=development` allow Together to generate a fake user `testuser#1234` for development purposes. If you need `DISCORD_CLIENT_SECRET`, contact Chanel, Eric, Matt, or Caleb.*
 
+It is not recommended for beginners, but you can create your own `DISCORD_CLIENT_ID` and `DISCORD_CLIENT_SECRET` by going to [Discord Developer Portal](https://discord.com/developers/docs/intro). 
 
-It is not recommended for beginners, but you can create your own `DISCORD_CLIENT_ID` and `DISCORD_CLIENT_SECRET` by going to [Discord Developer Portal](https://discord.com/developers/docs/intro); you must set the redirect to `http://localhost:2121/auth/discord/callback` for Together to function.
+Under **OAuth2**
+* Set up Client Id and Client Secret
+* Set the Redirects to `http://localhost:2121/auth/discord/callback`. 
+* Update .env to:
+```
+PORT = 2121
+DEV_DB_STRING=mongodb://127.0.0.1:27017/
+DB_STRING = mongodb://127.0.0.1:27017/
+DISCORD_CLIENT_ID = YOUR ID
+DISCORD_CLIENT_SECRET = YOUR SECRET
+OAUTH_REDIRECT_URL = http://localhost:3000/
+MOCK_USER=false
+NODE_ENV=development
+```
 
 **To start the Test Event API, execute this command:**
 
-- `npm run dev-concurrent-mockServer`
+- `npm run dev-concurrent`
 
 <!--
 | Doc | Overview |
