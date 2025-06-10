@@ -68,15 +68,14 @@ It is not recommended for beginners, but you can create your own `DISCORD_CLIENT
 
 Under **OAuth2**
 * Set up Client Id and Client Secret
-* Set the Redirects to `http://localhost:2121/auth/discord/callback`. 
+* Set the Redirects to `http://localhost:2121/api/auth/discord/callback`. 
 * Update .env to:
 ```
-PORT = 2121
-DEV_DB_STRING=mongodb://127.0.0.1:27017/
-DB_STRING = mongodb://127.0.0.1:27017/
-DISCORD_CLIENT_ID = YOUR ID
-DISCORD_CLIENT_SECRET = YOUR SECRET
-OAUTH_REDIRECT_URL = http://localhost:3000/
+PORT=2121
+DB_STRING=mongodb://127.0.0.1:27017/
+DISCORD_CLIENT_ID=YOUR ID
+DISCORD_CLIENT_SECRET=YOUR SECRET
+OAUTH_REDIRECT_URL=http://localhost:3000/
 MOCK_USER=false
 NODE_ENV=development
 ```
