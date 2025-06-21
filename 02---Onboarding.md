@@ -1,4 +1,4 @@
-# New Developer Onboarding
+# New Developer Onboarding 
 
 Welcome to Together! We're excited to have you and hope you'll find these resources helpful. If at any point there is some confusion, feel free to reach out to Eric or Caleb on Discord or join the [100Devs thread.](https://discord.com/channels/735923219315425401/1038482732633825442)
 
@@ -39,7 +39,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 
 ### .env template setup
 
-*Please copy and paste this template into a new .env file instead of removing .example from the `server/config` folder*
+*Please copy and paste this template into a new .env file instead of removing .example from the `server/` folder*
 
 Keeping `DB_STRING` as `mongodb://127.0.0.1:27017/` will generate an instanced MongoDB in your local. To view your database, you can use <a href="https://www.mongodb.com/products/compass" target="_blank">compass</a>. You can also create a [MongoDB database](https://www.mongodb.com/basics/create-database#:~:text=In%20MongoDB%20Compass%2C%20you%20create,Click%20%22Create%20Database%22) on [MongoDB.com](https://www.mongodb.com/), but would need to update the `DB_String` to [connect to MongoDB.](https://www.mongodb.com/docs/compass/current/connect/)
 
