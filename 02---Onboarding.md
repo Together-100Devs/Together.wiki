@@ -32,7 +32,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 ## Development Machine Setup
 - Fork the Together repo [(See contributing instructions.)](https://github.com/Together-100Devs/Together/wiki/04-Contributing)
 - Clone the forked repository to your local computer. [(See contributing instructions.)](https://github.com/Together-100Devs/Together/wiki/04-Contributing)
-- Complete and store `.env` file in the `server/config` folder
+- Complete and store `.env` file in the `server/` folder
 - Execute `node -v` and ensure you're on version 22.14.0. You can utilize [fnm](https://github.com/Schniz/fnm) to utilize 22.14.0. 
 - Execute `npm install` in the root folder.
 - `npm run dev` in the root folder. This starts the front-end and back-end in one terminal.
