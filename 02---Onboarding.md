@@ -82,7 +82,7 @@ NODE_ENV=development
 
 **To start the Test Event API, execute this command:**
 
-- `npm run dev-concurrent`
+- `npm run dev`
 
 <!--
 | Doc | Overview |
