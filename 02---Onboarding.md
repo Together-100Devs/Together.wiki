@@ -35,7 +35,7 @@ Anyone is welcome to join Together. If you're a beginner, we ask that you review
 - Complete and store `.env` file in the `server/config` folder
 - Execute `node -v` and ensure you're on version 22.14.0. You can utilize [fnm](https://github.com/Schniz/fnm) to utilize 22.14.0. 
 - Execute `npm install` in the root folder.
-- `npm run dev-concurrent` in the root folder. This starts the front-end and back-end in one terminal.
+- `npm run dev` in the root folder. This starts the front-end and back-end in one terminal.
 
 ### .env template setup
 
