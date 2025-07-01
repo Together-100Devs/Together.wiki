@@ -49,7 +49,7 @@ Keeping `DB_STRING` as `mongodb://127.0.0.1:27017/` will generate an instanced M
 # Please copy and paste this template into a new .env file instead of removing .example from the file name
 # Do not change PORT or OAUTH_REDIRECT_URL
 # DB_STRING will create a MongoDB instance on your computer but can be changed to a mongodb.com cluster
-PORT = 2121
+PORT=2121
 DEV_DB_STRING=mongodb://127.0.0.1:27017/
 DB_STRING=mongodb://127.0.0.1:27017/
 DISCORD_CLIENT_ID=1039303417199345684
