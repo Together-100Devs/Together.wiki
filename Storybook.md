@@ -1,4 +1,6 @@
-Storybook is a tool for viewing and developing UI components in isolation. It's useful for previewing component states, styling, and behavior without running the full application.
+Storybook is a tool for viewing and developing UI components in isolation. It's useful for previewing component states, styling, and behavior without running the full application. 
+
+[Storybook](https://storybook.js.org/)
 
 ## Running Storybook Locally
 
@@ -21,7 +23,7 @@ Storybook will automatically reload when files are updated
 
 ### How to Write a Story
 1. Keep your story next to the component or in a shared stories/ folder:
-```bash
+```jsx
 client/
 └── src/components/
     └── Button/
@@ -29,10 +31,9 @@ client/
         ├── Button.stories.jsx  ← this is your story file
 ```
 2. Example Button Component
-```
+```jsx
 // Button.jsx
 
-import React from 'react';
 import './button.css'; // Optional styling
 
 export default function Button({ children, variant = 'primary' }) {
@@ -41,10 +42,9 @@ export default function Button({ children, variant = 'primary' }) {
 }
 ```
 3. Basic Story File
-```
+```jsx
 // Button.stories.jsx
 
-import React from 'react';
 import Button from './Button';
 
 export default {
