@@ -1,6 +1,6 @@
 Storybook is a tool for viewing and developing UI components in isolation. It's useful for previewing component states, styling, and behavior without running the full application. 
 
-[Storybook](https://storybook.js.org/)
+[Storybook Docs](https://storybook.js.org/docs/writing-stories)
 
 ## Running Storybook Locally
 
