@@ -23,7 +23,7 @@ Storybook will automatically reload when files are updated
 
 ### How to Write a Story
 1. Keep your story next to the component or in a shared stories/ folder:
-```jsx
+```md
 client/
 └── src/components/
     └── Button/
